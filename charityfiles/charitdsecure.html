@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Donate Securely</title>
+    <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #2c4aa5;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+}
+/* hero image*/
+.hero-image{
+    width: 80%;
+    height: 80%;
+}
+/* Thank you section*/
+
+.thankyou-section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #1e2a1e;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.impact-text {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.impact-text h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #1e2a1e;
+}
+
+.impact-text p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #1e2a1e;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .card-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .impact-text {
+    text-align: center;
+  }
+
+  .card-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+/* Support section*/
+
+.support-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #1e2a1e;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.donate-btn {
+  background: #4e9a5b;
+  color: white;
+}
+
+.share-btn {
+  background: #dce3dc;
+  color: #1e2a1e;
+}
+
+.volunteer-btn {
+  background: #dce3dc;
+  color: #1e2a1e;
+  margin-top: 25px;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.description {
+  font-size: 18px;
+  margin: 25px 0 40px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.stay-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.email-box {
+  background: #e6e9e6;
+  padding: 18px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.email-box span {
+  font-size: 18px;
+}
+
+.email-box input {
+  width: 20px;
+  height: 20px;
+  accent-color: #4e9a5b;
+  cursor: pointer;
+}
+
+.footer-text {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #4e9a5b;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .stay-title {
+    text-align: center;
+  }
+
+  .email-box {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .email-box span {
+    font-size: 16px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+}
+
+/* Footer Links */
+.footer{
+    background: lightblue;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #2c4aa5;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2c4aa5;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.copyright {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+</style>
+<body>
+    <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">❤ HopeHands Foundation</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="charityhome.html">Home</a></li>
+          <li><a href="charityabout.html">About Us</a></li>
+          <li><a href="charitycauses.html">Causes</a></li>
+          <li><a href="charitydonate.html">Donate</a></li>
+          <li><a href="charitycontact.html">Contact</a></li>
+          <li><a href="#" class="btn-primary">Donate Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!--Donate Secure Image-->
+  <section class="hero">
+    <div class="hero-image">
+        <img src="dsimg.jpg" alt="Donate">
+    </div>
+  </section>
+
+  <!--Thank you section-->
+  <section class="thankyou-section">
+  <div class="container">
+
+    <h1>Thank You for Making a Difference ❤️</h1>
+    <p class="subtitle">
+      Your kindness has brought hope, care, and support to those who need it the most.
+    </p>
+
+    <div class="impact-text">
+      <h2>Your Impact</h2>
+      <p>
+        Your generous donation will directly support our mission to provide essential resources and 
+        opportunities to underserved communities. It will help us deliver critical services, 
+        empower individuals, and foster sustainable change.
+      </p>
+    </div>
+
+    <div class="card-wrapper">
+         <!-- Card 1 -->
+      <div class="card">
+        <img src="eduimg.jpg" alt="Education">
+        <div class="card-content">
+          <h3>Educated a child for a month</h3>
+          <p>Your contribution ensures a child receives quality education for an entire month.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="fserimg.jpg" alt="Meals">
+        <div class="card-content">
+          <h3>Provided meals for families</h3>
+          <p>Your donation helps provide nutritious meals to families in need.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="hcarimg.jpg" alt="Healthcare">
+        <div class="card-content">
+            <h3>Supported basic healthcare</h3>
+          <p>Your support aids in delivering essential healthcare services to those without access.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---Support Section-->
+<section class="support-section">
+  <div class="container">
+
+    <h1>Your Support Can Go Even Further</h1>
+
+    <div class="btn-group">
+      <button class="btn donate-btn">Donate Again</button>
+      <button class="btn share-btn">Share This Cause</button>
+    </div>
+
+    <p class="description">
+      Consider making a recurring donation to ensure continuous support for our programs.
+      Share our cause with your friends and family to help us reach more people.
+    </p>
+
+    <h2 class="stay-title">Stay Connected</h2>
+
+    <div class="email-box">
+      <span>Receive email updates</span>
+      <input type="checkbox" id="emailCheck">
+    </div>
+    <button class="btn volunteer-btn" onclick="openPage('charityvol.html')">Become a Volunteer</button>
+
+    <p class="footer-text">
+      From all of us at Hope Foundation — thank you for believing in humanity.
+    </p>
+
+  </div>
+</section>
+<!--Footer-->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Top Links -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-solid fa-plus"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+
+<script>
+    // Simple fade-in animation on scroll
+
+const cards = document.querySelectorAll(".card");
+
+window.addEventListener("scroll", () => {
+  cards.forEach(card => {
+    const cardTop = card.getBoundingClientRect().top;
+    if (cardTop < window.innerHeight - 100) {
+      card.style.opacity = "1";
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
+
+// Initial hidden state
+cards.forEach(card => {
+  card.style.opacity = "0";
+  card.style.transform = "translateY(40px)";
+  card.style.transition = "all 0.6s ease";
+});
+</script>
+
+<script>
+    // Checkbox interaction
+const emailCheck = document.getElementById("emailCheck");
+
+emailCheck.addEventListener("change", function () {
+  if (this.checked) {
+    alert("Thank you for subscribing to email updates!");
+  }
+});
+
+// Share button demo action
+document.querySelector(".share-btn").addEventListener("click", function () {
+  alert("Share this cause with your friends and family!");
+});
+
+// Donate button demo action
+document.querySelector(".donate-btn").addEventListener("click", function () {
+  alert("Redirecting to donation page...");
+});
+
+</script>
+
+<script>
+    function openPage(Page){
+        window.location.href=Page;
+    }
+</script>
+</html>

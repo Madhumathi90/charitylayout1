@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Contact</title>
+     <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #2c4aa5;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+/* contact */
+.contact-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 600px;
+      width: 100%;
+      padding: 25px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .contact-item span.icon {
+      font-size: 1.4rem;
+      margin-right: 10px;
+      color: #3498db;
+    }
+
+    .contact-item a {
+      color: #16a085;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .contact-item a:hover {
+      color: #1abc9c;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      .contact-card {
+        padding: 15px;
+      }
+      .contact-card h2 {
+        font-size: 1.4rem;
+      }
+      .contact-item {
+        font-size: 0.95rem;
+      }
+    }
+/*contact image */
+.image{
+    width: 80%;
+    height: 80%;
+}
+/*support section*/
+.support-section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 700px;
+      width: 100%;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .support-section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #2c3e50;
+    }
+
+    .support-section p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .support-btn {
+      flex: 1 1 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+      color: #fff;
+    }
+
+    .support-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .btn-trusted {
+      background: #27ae60; /* Green */
+    }
+
+    .btn-community {
+      background: #3498db; /* Blue */
+    }
+
+    .btn-difference {
+      background: #e74c3c; /* Red */
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      .support-section h2 {
+        font-size: 1.4rem;
+      }
+      .support-section p {
+        font-size: 0.95rem;
+      }
+      .support-btn {
+        flex: 1 1 100%;
+      }
+    }
+    /* Footer Links */
+.footer{
+    background: lightblue;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #2c4aa5;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2c4aa5;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.copyright {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+</style>
+<body>
+     <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">❤ HopeHands Foundation</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="charityhome.html">Home</a></li>
+          <li><a href="charityabout.html">About Us</a></li>
+          <li><a href="charitycauses.html">Causes</a></li>
+          <li><a href="charitydonate.html">Donate</a></li>
+          <li><a href="charitycontact.html">Contact</a></li>
+          <li><a href="#" class="btn-primary">Donate Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!---Contact-->
+  <div class="contact-card">
+    <h2>Get in Touch With Us</h2>
+
+    <div class="contact-item">
+      <span class="icon">✉️</span>
+      <a href="mailto:support@hopehands.org">support@hopehands.org</a>
+    </div>
+
+    <div class="contact-item">
+      <span class="icon">📞</span>
+      <a href="tel:+919876543210">+91 98765 43210</a>
+    </div>
+
+    <div class="contact-item">
+      <span class="icon">📍</span>
+      Chennai, India
+    </div>
+  </div>
+<!---contact image-->
+  <section class="contact-image">
+    <div class="image">
+        <img src="cmap.jpg" alt="googlemap">
+    </div>
+  </section>
+<!---Support section-->
+  <div class="support-section">
+    <h2>Support & Trust</h2>
+    <p>We believe in transparency, trust, and people-powered change. Every volunteer helps us move closer to a better future.</p>
+
+    <div class="button-group">
+      <button class="support-btn btn-trusted">🛡️ Trusted by Volunteers</button>
+      <button class="support-btn btn-community">👥 Community Support</button>
+      <button class="support-btn btn-difference">❤️ Making a Difference</button>
+    </div>
+  </div>
+  <!--Footer-->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Top Links -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-solid fa-plus"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

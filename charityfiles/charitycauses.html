@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Causes</title>
+    <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #2c4aa5;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+/* Charity causes */
+.card h2{
+    font-weight: bold;
+    color: black;
+
+}
+.card p{
+    font-weight: 18px;
+}
+ .cause-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 900px;
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cause-image {
+      width: 100%;
+      height: auto;
+    }
+
+    .cause-content {
+      padding: 20px;
+    }
+
+    .cause-content h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .cause-content h3 {
+      font-size: 1.4rem;
+      margin: 15px 0 10px;
+      color: #16a085;
+    }
+
+    .cause-content p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    .donate-btn {
+      display: inline-block;
+      background: blue;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .donate-btn:hover {
+      background: #c0392b;
+    }
+
+    /* Responsive adjustments */
+    @media (min-width: 768px) {
+      .cause-card {
+        flex-direction: row;
+      }
+      .cause-image {
+        width: 50%;
+        object-fit: cover;
+      }
+      .cause-content {
+        width: 50%;
+      }
+    }
+   
+/* Footer Links */
+.footer{
+    background: lightblue;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #2c4aa5;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2c4aa5;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.copyright {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+</style>
+<body>
+     <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">❤ HopeHands Foundation</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="charityhome.html">Home</a></li>
+          <li><a href="charityabout.html">About Us</a></li>
+          <li><a href="charitycauses.html">Causes</a></li>
+          <li><a href="charitydonate.html">Donate</a></li>
+          <li><a href="charitycontact.html">Contact</a></li>
+          <li><a href="#" class="btn-primary">Donate Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<!--Charity Causes-->
+<section class="card">
+    <h2>Our Causes</h2>
+      <p>Explore the various initiatives and projects we are dedicated to supporting. Your contribution can make a significant difference in the lives of those in need.</p>
+
+<div class="cause-card">
+    
+    <!-- Replace with your actual image -->
+    <img src="cauimg1.jpg" alt="Healthcare for Children" class="cause-image">
+
+    <div class="cause-content">
+      
+      <h3>Healthcare for Children</h3>
+      <p>Many children lack access to basic healthcare, leading to preventable diseases and suffering. We aim to bridge this gap by providing comprehensive medical support.</p>
+      <p>Your donation will help provide essential medical care, including surgeries, treatments, and rehabilitation, to children suffering from critical illnesses.</p>
+
+      <a href="#" class="donate-btn" id="donateBtn" onclick="openPage('charitydonate.html')">Donate for this cause</a>
+    </div>
+  </div><br>
+
+  <div class="cause-card">
+    <!-- Replace with your actual image -->
+    <img src="cauimg2.jpg" alt="Education for all" class="cause-image">
+
+    <div class="cause-content">
+      
+      <h3>Education for All</h3>
+      <p>Education is a fundamental right, yet many children are deprived of it due to poverty. We strive to provide quality education and resourcesto these children</p>
+      <p>Your support will fund educational programs, school supplies, and mentorship opportunities for underprivileged children, helping them achieve their full potential.</p>
+      <a href="#" class="donate-btn" id="donateBtn">Donate for this cause</a>
+    </div>
+  </div><br>
+
+  <div class="cause-card">
+    <!-- Replace with your actual image -->
+    <img src="cauimg3.jpg" alt="Poverty Relief" class="cause-image">
+
+    <div class="cause-content">
+      
+      <h3>Poverty Relief</h3>
+      <p>Poverty affects millions, leading to hunger, homelessness, and lack of basic necessities. We work to alleviate poverty by providing essential resources and support.</p>
+      <p>Your Contribution will help us provide nutritious meals, clean water, and safe shelter to families struggling with poverty, ensuring their basic needs are met.</p>
+      <a href="#" class="donate-btn" id="donateBtn">Donate for this cause</a>
+    </div>
+  </div><br>
+
+<div class="cause-card">
+    <!-- Replace with your actual image -->
+    <img src="cauimg4.jpg" alt="Environmental sustainability" class="cause-image">
+
+    <div class="cause-content">
+      
+      <h3>Environmental sustainability</h3>
+      <p>Protecting our Planet is crucial for future generations. We focus on Environmental conservation and sustainability to ensure a healthy world for all.</p>
+      <p>Your donation will support our efforts to protect the environment, promote sustainable practices, and raise awareness about climate change</p>
+      <a href="#" class="donate-btn" id="donateBtn">Donate for this cause</a>
+    </div>
+  </div>
+</section><br>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Top Links -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-solid fa-plus"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+<script>
+    function openPage(Page){
+        window.location.href=Page;
+    }
+</script>
+</html>

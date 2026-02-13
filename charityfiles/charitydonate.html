@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Donate</title>
+    <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<style>
+     * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #2c4aa5;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+/* donate */
+
+    .donation-container {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 700px;
+      width: 100%;
+      padding: 25px;
+    }
+
+    .donation-container h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    .donation-container p {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .donor-info {
+      margin-bottom: 25px;
+    }
+
+    .donor-info label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .donor-info input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .donation-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      justify-content: center;
+    }
+
+    .donation-btn {
+      flex: 1 1 45%;
+      background: #ecf0f1;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .donation-btn.active {
+      background: #3498db;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .custom-input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      display: none;
+    }
+
+    .cause-label {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      text-align: center;
+      color: #16a085;
+      font-weight: bold;
+    }
+
+    .donate-securely {
+      display: block;
+      width: 100%;
+      background: #3498db;
+      color: #fff;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .donate-securely:hover {
+      background: #2980b9;
+    }
+
+    .secure-msg {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #7f8c8d;
+      text-align: center;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      .donation-btn {
+        flex: 1 1 100%;
+      }
+    }
+   
+
+.dropdown-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.dropdown-header {
+  background: #e8e8e8;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+}
+
+.arrow {
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid #555;
+  border-bottom: 2px solid #555;
+  transform: rotate(-45deg);
+  transition: 0.3s ease;
+}
+
+.arrow.rotate {
+  transform: rotate(135deg);
+}
+
+.dropdown-content {
+  margin-top: 10px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dropdown-item {
+  background: #e8e8e8;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background: #dddddd;
+}
+
+/* Smooth animation */
+.dropdown-content.show {
+  display: flex;
+  animation: fadeDown 0.3s ease;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .dropdown-header,
+  .dropdown-item {
+    font-size: 16px;
+    padding: 15px;
+  }
+}
+    /* Footer Links */
+.footer{
+    background: lightblue;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #2c4aa5;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2c4aa5;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.copyright {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+
+</style>
+<body>
+    <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">❤ HopeHands Foundation</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="charityhome.html">Home</a></li>
+          <li><a href="charityabout.html">About Us</a></li>
+          <li><a href="charitycauses.html">Causes</a></li>
+          <li><a href="charitydonate.html">Donate</a></li>
+          <li><a href="charitycontact.html">Contact</a></li>
+          <li><a href="#" class="btn-primary">Donate Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!--donate-->
+<div class="donation-container">
+    <h2>Make a Difference Today</h2>
+    <p>Your generous donation will help us continue our mission to support communities in need. Choose an amount below or enter a custom amount to make a secure donation.</p>
+
+    <div class="donor-info">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <label for="address">Address</label>
+      <input type="text" id="address" placeholder="Enter your address">
+    </div>
+
+    <h3 style="text-align:center; margin-bottom:10px;">Select Donation Amount</h3>
+    <div class="donation-options">
+      <button class="donation-btn" data-amount="500">₹500</button>
+      <button class="donation-btn" data-amount="1000">₹1000</button>
+      <button class="donation-btn" data-amount="2000">₹2000</button>
+      <button class="donation-btn" data-amount="custom">Custom</button>
+    </div>
+
+     <div class="dropdown-container">
+
+  <div class="dropdown-header" id="dropdownToggle">
+    <span>Select a Cause</span>
+    <div class="arrow"></div>
+  </div>
+
+  <div class="dropdown-content" id="dropdownContent">
+    <div class="dropdown-item">Healthcare for children</div>
+    <div class="dropdown-item">Education for All</div>
+    <div class="dropdown-item">Poverty Relief</div>
+    <div class="dropdown-item">Environmental regrowth</div>
+  </div>
+</div><br>
+
+    <button class="donate-securely" id="donateBtn" onclick="openPage('charitdsecure.html')">Donate Securely</button>
+    <div class="secure-msg">Your donation is safe with us. We use secure payment processing.</div>
+  </div>
+<!--Footer-->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Top Links -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-solid fa-plus"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+
+<script>
+    const buttons = document.querySelectorAll('.donation-btn');
+    const customInput = document.getElementById('customAmount');
+    let selectedAmount = null;
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        if (btn.dataset.amount === 'custom') {
+          customInput.style.display = 'block';
+          customInput.focus();
+          selectedAmount = null;
+        } else {
+          customInput.style.display = 'none';
+          selectedAmount = btn.dataset.amount;
+        }
+      });
+    });
+
+    document.getElementById('donateBtn').addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const address = document.getElementById('address').value.trim();
+
+      if (!name || !email || !address) {
+        alert('Please fill in all donor information fields.');
+        return;
+      }
+
+      let amount = selectedAmount || customInput.value;
+      if (!amount) {
+        alert('Please select or enter a donation amount.');
+        return;
+      }
+
+      alert(`Thank you, ${name}! You are donating ₹${amount}. Redirecting to secure payment...`);
+      // Example redirect:
+      // window.location.href = "secure-payment.html";
+    });
+  </script>
+
+
+<script>
+  function openPage(Page){
+    window.location.href=Page;
+  }
+</script>
+
+<script>
+  const toggle = document.getElementById("dropdownToggle");
+const content = document.getElementById("dropdownContent");
+const arrow = document.querySelector(".arrow");
+
+toggle.addEventListener("click", () => {
+  content.classList.toggle("show");
+  arrow.classList.toggle("rotate");
+});
+
+// Optional: Click item to select
+document.querySelectorAll(".dropdown-item").forEach(item => {
+  item.addEventListener("click", () => {
+    document.querySelector(".dropdown-header span").textContent = item.textContent;
+    content.classList.remove("show");
+    arrow.classList.remove("rotate");
+  });
+});
+
+</script>
+</html>

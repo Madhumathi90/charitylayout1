@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity About</title>
+    <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #2c4aa5;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+}
+
+
+/* About Section */
+.about-section{
+  padding:80px 20px;
+  text-align:center;
+  background: white;
+}
+
+.about-section h1{
+  font-size:40px;
+  margin-bottom:20px;
+  font-weight:700;
+  color:#111827;
+}
+
+.about-section h2{
+  font-size:28px;
+  margin-bottom:25px;
+  font-weight:600;
+  color:#1f2937;
+}
+
+.about-section p{
+  max-width:900px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.8;
+  color:#374151;
+}
+
+/* Animation */
+.fade-in{
+  opacity:0;
+  transform:translateY(20px);
+  transition:all 0.8s ease;
+}
+
+.fade-in.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+  .about-section{
+    padding:60px 15px;
+  }
+
+  .about-section h1{
+    font-size:30px;
+  }
+
+  .about-section h2{
+    font-size:22px;
+  }
+
+  .about-section p{
+    font-size:16px;
+  }
+}
+
+@media(max-width:480px){
+
+  .about-section h1{
+    font-size:26px;
+  }
+
+  .about-section h2{
+    font-size:20px;
+  }
+
+  .about-section p{
+    font-size:15px;
+  }
+}
+.about-image{
+    width: 80%;
+    height: 80%;
+}
+
+
+/* Section Styling */
+.section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.section h1{
+  font-size:36px;
+  margin-bottom:25px;
+}
+
+.section p{
+  max-width:1000px;
+  margin:0 auto 40px auto;
+  font-size:18px;
+  line-height:1.8;
+  color:#374151;
+}
+
+/* Values Grid */
+.values-title{
+  font-size:30px;
+  margin-bottom:50px;
+}
+
+.values-container{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap:40px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* Value Card */
+.value-card{
+  background:#ffffff;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1);
+  text-align:left;
+  transition:0.3s ease;
+}
+
+.value-card:hover{
+  transform:translateY(-8px);
+}
+
+.value-icon{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.value-card h3{
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.value-card p{
+  font-size:15px;
+  line-height:1.6;
+  color:#6b7280;
+}
+
+/* Animation */
+.fade-up{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.8s ease;
+}
+
+.fade-up.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+  .section{
+    padding:60px 15px;
+  }
+
+  .section h1{
+    font-size:28px;
+  }
+
+  .values-title{
+    font-size:24px;
+  }
+
+  .section p{
+    font-size:16px;
+  }
+}
+
+@media(max-width:480px){
+
+  .section h1{
+    font-size:24px;
+  }
+
+  .values-title{
+    font-size:20px;
+  }
+
+  .section p{
+    font-size:15px;
+  }
+}
+
+
+/* Section */
+.team-section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.team-section h1{
+  font-size:36px;
+  margin-bottom:60px;
+  color:#111827;
+}
+
+/* Grid */
+.team-container{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap:60px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* Card */
+.team-card{
+  transition:0.4s ease;
+}
+
+.team-card:hover{
+  transform:translateY(-10px);
+}
+
+/* Circular Image */
+.team-img{
+  width:220px;
+  height:220px;
+  margin:auto;
+  border-radius:50%;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.team-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* Text */
+.team-card h3{
+  margin-top:20px;
+  font-size:20px;
+  color:#111827;
+}
+
+.team-card p{
+  font-size:15px;
+  color:#6b7280;
+  margin-top:5px;
+}
+
+/* Animation */
+.fade-up{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.8s ease;
+}
+
+.fade-up.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+  .team-section{
+    padding:60px 15px;
+  }
+
+  .team-section h1{
+    font-size:28px;
+  }
+
+  .team-img{
+    width:180px;
+    height:180px;
+  }
+}
+
+@media(max-width:480px){
+
+  .team-img{
+    width:150px;
+    height:150px;
+  }
+
+  .team-card h3{
+    font-size:18px;
+  }
+}
+
+/* Footer Links */
+.footer{
+    background: lightblue;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #2c4aa5;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2c4aa5;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.copyright {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+</style>
+<body>
+     <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">❤ HopeHands Foundation</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="charityhome.html">Home</a></li>
+          <li><a href="charityabout.html">About Us</a></li>
+          <li><a href="charitycauses.html">Causes</a></li>
+          <li><a href="charitydonate.html">Donate</a></li>
+          <li><a href="charitycontact.html">Contact</a></li>
+          <li><a href="#" class="btn-primary">Donate Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!--About Section-->
+  <section class="about-section">
+  <h1>About Us</h1>
+  <h2>Our Story</h2>
+  <p>
+    HopeHands Foundation was established in 2010 by Sarah Johnson and David Lee,
+    two individuals driven by a shared vision of creating a world where every
+    person has access to basic necessities and opportunities for a better life.
+    Their journey began with a small community project, addressing immediate
+    needs such as food and shelter for underprivileged families. Over the years,
+    their dedication and the support of countless volunteers and donors have
+    transformed HopeHands into a leading organization, impacting thousands of
+    lives across various communities.
+  </p>
+</section>
+<!--About section Image-->
+<section class="about">
+    <div class="about-image">
+        <img src="abimg.jpg" alt="AboutImage">
+    </div>
+</section>
+<!--Our Vision-->
+<section class="section fade-up">
+  <h1>Vision & Mission</h1>
+
+  <p>
+    Our vision is to build a world where every individual has the opportunity to thrive, 
+    free from poverty and injustice. We strive to empower communities, ensuring access 
+    to essential resources and fostering sustainable development. Our mission is to 
+    mobilize resources, engage volunteers, and collaborate with partners to deliver 
+    impactful programs that address the root causes of poverty and inequality. 
+    We are committed to transparency, accountability, and the ethical use of all 
+    resources entrusted to us.
+  </p>
+  
+  <h2 class="values-title">Our Values</h2>
+
+  <div class="values-container">
+
+    <div class="value-card fade-up">
+      <div class="value-icon">🤝</div>
+      <h3>Compassion</h3>
+      <p>
+        We approach our work with empathy and understanding, 
+        recognizing the inherent dignity of every person.
+      </p>
+    </div>
+
+    <div class="value-card fade-up">
+      <div class="value-icon">👥</div>
+      <h3>Collaboration</h3>
+      <p>
+        We believe in the power of partnerships and collective action 
+        to achieve lasting change.
+      </p>
+    </div>
+
+    <div class="value-card fade-up">
+      <div class="value-icon">🛡️</div>
+      <h3>Integrity</h3>
+      <p>
+        We uphold the highest standards of honesty and ethical conduct 
+        in all our endeavors.
+      </p>
+    </div>
+  </div>
+
+  <!--Our Team-->
+  
+<section class="team-section">
+  <h1>Our Team</h1>
+
+  <div class="team-container">
+
+    <div class="team-card fade-up">
+      <div class="team-img">
+        <img src="timg1.jpg" alt="Sarah Johnson">
+      </div>
+      <h3>Sarah Johnson</h3>
+      <p>Co-Founder & Executive Director</p>
+    </div>
+
+    <div class="team-card fade-up">
+      <div class="team-img">
+        <img src="timg2.jpg" alt="David Lee">
+      </div>
+      <h3>David Lee</h3>
+      <p>Co-Founder & Program Director</p>
+    </div>
+
+    <div class="team-card fade-up">
+      <div class="team-img">
+        <img src="timg3.jpg" alt="Emily Carter">
+      </div>
+      <h3>Emily Carter</h3>
+      <p>Volunteer Coordinator</p>
+    </div>
+  </div>
+</section>
+<!--Footer-->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Top Links -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-solid fa-plus"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+<script>
+// Scroll animation
+const elements = document.querySelectorAll(".fade-up");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+},{ threshold:0.2 });
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+
+</html>
